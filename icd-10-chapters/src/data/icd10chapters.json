@@ -1,0 +1,104 @@
+[
+  {
+    "chapter": 1,
+    "title": "Certain infectious and parasitic diseases",
+    "range": "A00–B99"
+  },
+  { "chapter": 2, "title": "Neoplasms", "range": "C00–D49" },
+  {
+    "chapter": 3,
+    "title": "Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism",
+    "range": "D50–D89"
+  },
+  {
+    "chapter": 4,
+    "title": "Endocrine, nutritional and metabolic diseases",
+    "range": "E00–E89"
+  },
+  {
+    "chapter": 5,
+    "title": "Mental, Behavioral and Neurodevelopmental disorders",
+    "range": "F01–F99"
+  },
+  {
+    "chapter": 6,
+    "title": "Diseases of the nervous system",
+    "range": "G00–G99"
+  },
+  {
+    "chapter": 7,
+    "title": "Diseases of the eye and adnexa",
+    "range": "H00–H59"
+  },
+  {
+    "chapter": 8,
+    "title": "Diseases of the ear and mastoid process",
+    "range": "H60–H95"
+  },
+  {
+    "chapter": 9,
+    "title": "Diseases of the circulatory system",
+    "range": "I00–I99"
+  },
+  {
+    "chapter": 10,
+    "title": "Diseases of the respiratory system",
+    "range": "J00–J99"
+  },
+  {
+    "chapter": 11,
+    "title": "Diseases of the digestive system",
+    "range": "K00–K95"
+  },
+  {
+    "chapter": 12,
+    "title": "Diseases of the skin and subcutaneous tissue",
+    "range": "L00–L99"
+  },
+  {
+    "chapter": 13,
+    "title": "Diseases of the musculoskeletal system and connective tissue",
+    "range": "M00–M99"
+  },
+  {
+    "chapter": 14,
+    "title": "Diseases of the genitourinary system",
+    "range": "N00–N99"
+  },
+  {
+    "chapter": 15,
+    "title": "Pregnancy, childbirth and the puerperium",
+    "range": "O00–O9A"
+  },
+  {
+    "chapter": 16,
+    "title": "Certain conditions originating in the perinatal period",
+    "range": "P00–P96"
+  },
+  {
+    "chapter": 17,
+    "title": "Congenital malformations, deformations and chromosomal abnormalities",
+    "range": "Q00–Q99"
+  },
+  {
+    "chapter": 18,
+    "title": "Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified",
+    "range": "R00–R99"
+  },
+  {
+    "chapter": 19,
+    "title": "Injury, poisoning and certain other consequences of external causes",
+    "range": "S00–T88"
+  },
+  {
+    "chapter": 20,
+    "title": "External causes of morbidity",
+    "range": "V00–Y99"
+  },
+  {
+    "chapter": 21,
+    "title": "Factors influencing health status and contact with health services",
+    "range": "Z00–Z99"
+  },
+  { "chapter": 22, "title": "Codes for special purposes", "range": "U00–U85" }
+]

@@ -16,7 +16,7 @@ export default function Flashcard() {
     const correctRange = currentCard.range.toLowerCase().trim();
     const input = userInput.toLowerCase().trim();
 
-    if (input === correctTitle || input === correctRange) {
+    if (correctTitle.includes(input) || input === correctRange) {
       setFeedback("✅ Correct!");
     } else {
       setFeedback(
@@ -34,13 +34,20 @@ export default function Flashcard() {
   };
 
   return (
-    <div className="flashcard-container flex justify-center items-center min-h-screen">
-      <div
-        className="flashcard-main w-[300px] h-[200px] border-4 border-red-600 rounded-lg shadow-lg p-8"
-        style={{ backgroundColor: "#FAC0D5" }}
-      >
-        <div className="flashcard-header text-center mb-12">
-          <h2 className="text-2xl font-bold mb-8 text-gray-800">
+    <div className="flex justify-center items-center min-h-screen bg-gray-100">
+      <div className="relative w-96 bg-white border border-gray-300 rounded-lg shadow-lg p-6 flex flex-col gap-7">
+        <div className="absolute inset-0 pointer-events-none">
+          <div className="absolute top-6 left-0 right-0 border-t border-blue-300"></div>
+          <div className="absolute top-12 left-0 right-0 border-t border-gray-200"></div>
+          <div className="absolute top-20 left-0 right-0 border-t border-gray-200"></div>
+          <div className="absolute top-28 left-0 right-0 border-t border-gray-200"></div>
+          <div className="absolute top-36 left-0 right-0 border-t border-gray-200"></div>
+          <div className="absolute top-44 left-0 right-0 border-t border-gray-200"></div>
+          <div className="absolute top-52 left-0 right-0 border-t border-gray-200"></div>
+        </div>
+
+        <div className="flashcard-content z-10 text-center mt-7">
+          <h2 className="text-xl font-bold mb-4 text-gray-800">
             Chapter {currentCard.chapter}
           </h2>
 
@@ -49,27 +56,35 @@ export default function Flashcard() {
             placeholder="Type chapter name or code range"
             value={userInput}
             onChange={(e) => setUserInput(e.target.value)}
-            className="w-13/20 p-4 border-2 border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-400 text-lg"
+            onKeyDown={(e) => {
+              if (e.key === "Enter") {
+                checkAnswer();
+              }
+              if (e.key === "ArrowRight") {
+                nextCard();
+              }
+            }}
+            className="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-400 placeholder:text-center text-center"
           />
         </div>
 
-        <div className="flashcard-buttons flex justify-center gap-8 mt-8">
+        <div className="flashcard-buttons z-10 flex justify-between items-center">
           <button
             onClick={checkAnswer}
-            className="px-8 py-4 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition font-medium text-lg"
+            className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 transition"
           >
             Check
           </button>
           <button
             onClick={nextCard}
-            className="px-8 py-4 bg-green-500 text-white rounded-lg hover:bg-green-600 transition font-medium text-lg"
+            className="px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600 transition"
           >
             Next
           </button>
         </div>
 
         {feedback && (
-          <p className="flashcard-feedback text-center text-lg font-medium text-gray-700">
+          <p className="z-10 text-sm font-medium text-gray-700 text-center">
             {feedback}
           </p>
         )}

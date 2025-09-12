@@ -82,12 +82,12 @@
   },
   {
     "chapter": 18,
-    "title": "Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified",
+    "title": "Symptoms, signs and abnormal clinical and laboratory findings, NEC - not elsewhere classified, signs and symptoms of UTI",
     "range": "R00–R99"
   },
   {
     "chapter": 19,
-    "title": "Injury, poisoning and certain other consequences of external causes",
+    "title": "Injury, poisoning and certain other consequences of external causes - allergic reaction",
     "range": "S00–T88"
   },
   {
@@ -97,7 +97,7 @@
   },
   {
     "chapter": 21,
-    "title": "Factors influencing health status and contact with health services",
+    "title": "Factors influencing health status and contact with health services - can influence health status",
     "range": "Z00–Z99"
   },
   { "chapter": 22, "title": "Codes for special purposes", "range": "U00–U85" }
